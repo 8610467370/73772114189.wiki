@@ -36,9 +36,13 @@ Afterwards, Create GitHub account with personal mail ID and sigin the github pag
 ![loginGITHUB](https://github.com/8610467370/73772114189/assets/109857892/cf6fabb9-ae7f-4436-9755-4041a8622f79)
 
  Then, Create a remote repo in Github account with the name as **73772114189** and take the screenshot of the repo.
-   ### **Here's the Screenshot of the github page:**
+
+   ### **Here's the Screenshot of the repository page:**
+ 
+![repoCreate](https://github.com/8610467370/73772114189/assets/109857892/79dfcece-1709-483a-a50f-36f192f0618c)
+
    
-![repoCreate](https://github.com/8610467370/73772114189/assets/109857892/50700964-1ce2-4499-b34d-17df94e6e30c)
+
 
 
 
