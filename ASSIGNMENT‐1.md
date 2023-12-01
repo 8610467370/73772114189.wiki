@@ -1,6 +1,6 @@
 # Q1 : Virtualization:
        
-   #####  In Virtualization, the first thing I have done is download and install the Oracle Virtual Box and then I have download the Ubuntu VM from osboxes.org(https://www.osboxes.org/),Image: Ubuntu 23.10 Mantic Minotaur,Type:VirtualBox (VDI) 64bit.
+   #####  In Virtualization, the first thing I have done is download and install the Oracle Virtual Box and then I have download the Ubuntu VM from osboxes.org(https://www.osboxes.org/), Image: Ubuntu 23.10 Mantic Minotaur, Type: VirtualBox (VDI) 64bit.
 
 ### **Then, I have import the Ubuntu VM in the virtual box by creating a new VM.**
   
