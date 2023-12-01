@@ -21,6 +21,9 @@
 
 
 
+
+
+
 # Q2: Git + GitHub:
   
  Here , first I have created a directory named as **73772114189_sam** and go inside the directory then install Git in the Ubuntu VM by giving the command as **sudo apt install git** and check the git version by giving the command as **git --version** then take the screenshot of git version that I have installed. 
@@ -50,6 +53,26 @@ Then,I have created a file with in the format **73772114189.txt**:
 * 	Area of Interest:
 
 ![textFile](https://github.com/8610467370/73772114189/assets/109857892/486f13d8-6809-4bb5-b067-913872af2c4d)
+
+
+Then , I have add the file **73772114189.txt** to the staging area using the command **git add 73772114189.txt**,and then take the 
+screenshot of this.
+### **Here's the Screenshot of the git add command:**
+
+![gitadd](https://github.com/8610467370/73772114189/assets/109857892/80a2e657-32e7-4627-95f1-78a459c857c8)
+
+Then, commit the file **73772114189.txt** to the repo named as **73772114189 **using the command **git commit -m"73772114189.txt committed successfully" **.Here -m is a message to be saved during commit.
+
+### **Here's the Screenshot of the git commit command:**
+
+![gitcommit](https://github.com/8610467370/73772114189/assets/109857892/a019aa24-3f88-4a64-a0d8-e3647b6a9778)
+
+Finally , push the file **73772114189.txt** from local repo to the remote repo using the command **git remote add origin https://github.com/8610467370/73772114189** and **git push origin master **.And then take the screenshot of this.
+
+### **Here's the Screenshot of the git push origin master command:**
+
+![pushTOorigin](https://github.com/8610467370/73772114189/assets/109857892/253de3bb-1765-43aa-800a-aff7fc61bef4)
+
 
 
    
