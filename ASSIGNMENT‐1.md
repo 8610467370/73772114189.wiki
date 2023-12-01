@@ -12,7 +12,7 @@
 
 ![ubuntu_login](https://github.com/8610467370/73772114189/assets/109857892/4d714660-4949-4603-a622-2be4064e82ce)
 
-### Create a remote repo in Github account with the name as register_number
+### **Create a remote repo in Github account with the name as register_number**
 
 
 
