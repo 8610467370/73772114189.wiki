@@ -20,6 +20,7 @@
 
 
 
+
 # Q2: Git + GitHub:
   
  Here , first I have created a directory named as **73772114189_sam** and go inside the directory then install Git in the Ubuntu VM by giving the command as **sudo apt install git** and check the git version by giving the command as **git --version** then take the screenshot of git version that I have installed. 
@@ -35,11 +36,19 @@ Afterwards, Create GitHub account with personal mail ID and sigin the github pag
 
 ![loginGITHUB](https://github.com/8610467370/73772114189/assets/109857892/cf6fabb9-ae7f-4436-9755-4041a8622f79)
 
- Then, Create a remote repo in Github account with the name as **73772114189** and take the screenshot of the repo.
+ Then,I have created a remote repo in Github account with the name as **73772114189** and take the screenshot of the repo.
 
    ### **Here's the Screenshot of the repository page:**
  
 ![repoCreate](https://github.com/8610467370/73772114189/assets/109857892/79dfcece-1709-483a-a50f-36f192f0618c)
+
+Then,I have created a file with in the format **73772114189.txt**: 
+* 	Name:
+* 	Department:
+* 	Year:
+* 	Register Number:
+* 	Area of Interest:
+
 
    
 
