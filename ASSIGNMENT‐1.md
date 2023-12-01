@@ -20,7 +20,7 @@
 
 # Q2: Git + GitHub:
   
- Here , first I have install Git in the Ubuntu VM by giving the command as **sudo apt install git** and check the git version by giving the command as **git --version** then take the screenshot of git version that I have installed. 
+ Here , first I have created a directory named as **73772114189_sam** and go inside the directory then install Git in the Ubuntu VM by giving the command as **sudo apt install git** and check the git version by giving the command as **git --version** then take the screenshot of git version that I have installed. 
   
    ### **Here's the Screenshot of the git version that I have installed:**
 
