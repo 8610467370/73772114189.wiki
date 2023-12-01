@@ -1,6 +1,6 @@
 # Q1 : Virtualization:
        
-   #####  In Virtualization, the first thing I have done is download and install the Oracle Virtual Box and then I have download the Ubuntu VM from osboxes.org(https://www.osboxes.org/), Image: Ubuntu 23.10 Mantic Minotaur, Type: VirtualBox (VDI) 64bit.
+   In Virtualization, the first thing I have done is download and install the Oracle Virtual Box and then I have download the Ubuntu VM from osboxes.org(https://www.osboxes.org/), Image: Ubuntu 23.10 Mantic Minotaur, Type: VirtualBox (VDI) 64bit.
 
 ### **Then, I have import the Ubuntu VM in the virtual box by creating a new VM.**
   
@@ -23,6 +23,10 @@
    ##### Here first I Have install Git in the Ubuntu VM and then take the screenshot of git version that I have installed. 
   
    ### **Here's the Screenshot of the git version that I have installed:**
+
+   
+![git](https://github.com/8610467370/73772114189/assets/109857892/6aff4b09-3e35-4289-86d3-02cfbc2a0284)
+
 
 
  
