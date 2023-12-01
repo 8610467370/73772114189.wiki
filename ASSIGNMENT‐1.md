@@ -20,7 +20,7 @@
 
 # Q2: Git + GitHub:
   
-   ##### Here first I Have install Git in the Ubuntu VM and then take the screenshot of git version that I have installed. 
+ Here first I Have install Git in the Ubuntu VM and then take the screenshot of git version that I have installed. 
   
    ### **Here's the Screenshot of the git version that I have installed:**
 
