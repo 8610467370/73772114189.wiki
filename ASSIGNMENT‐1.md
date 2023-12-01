@@ -12,11 +12,7 @@
 
 ![ubuntu_login](https://github.com/8610467370/73772114189/assets/109857892/4d714660-4949-4603-a622-2be4064e82ce)
 
-Atlast , the file **73772114189.txt** is pushed to the remote repo which is pushed in the repo named as **73772114189**.
 
-### **Here's the Screenshot of the file to be pushed in remote repo:**
-
-![repoTextFile](https://github.com/8610467370/73772114189/assets/109857892/f3a062ad-1468-4bec-9e7c-4b4eb8ba0f32)
 
 
 
@@ -81,6 +77,12 @@ Finally , push the file **73772114189.txt** from local repo to the remote repo u
 ### **Here's the Screenshot of the git push origin master command:**
 
 ![pushTOorigin](https://github.com/8610467370/73772114189/assets/109857892/253de3bb-1765-43aa-800a-aff7fc61bef4)
+
+Atlast , the file **73772114189.txt** is pushed to the remote repo which is pushed in the repo named as **73772114189**.
+
+### **Here's the Screenshot of the file to be pushed in remote repo:**
+
+![repoTextFile](https://github.com/8610467370/73772114189/assets/109857892/f3a062ad-1468-4bec-9e7c-4b4eb8ba0f32)
 
 
 
