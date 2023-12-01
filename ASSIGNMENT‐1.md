@@ -61,13 +61,13 @@ screenshot of this.
 
 ![gitadd](https://github.com/8610467370/73772114189/assets/109857892/80a2e657-32e7-4627-95f1-78a459c857c8)
 
-Then, commit the file **73772114189.txt** to the repo named as **73772114189 **using the command **git commit -m"73772114189.txt committed successfully" **.Here -m is a message to be saved during commit.
+Then, commit the file **73772114189.txt** to the repo named as **73772114189** using the command **git commit -m"73772114189.txt committed successfully"** .Here -m is a message to be saved during commit.
 
 ### **Here's the Screenshot of the git commit command:**
 
 ![gitcommit](https://github.com/8610467370/73772114189/assets/109857892/a019aa24-3f88-4a64-a0d8-e3647b6a9778)
 
-Finally , push the file **73772114189.txt** from local repo to the remote repo using the command **git remote add origin https://github.com/8610467370/73772114189** and **git push origin master **.And then take the screenshot of this.
+Finally , push the file **73772114189.txt** from local repo to the remote repo using the command **git remote add origin https://github.com/8610467370/73772114189** and **git push origin master** .And then take the screenshot of this.
 
 ### **Here's the Screenshot of the git push origin master command:**
 
