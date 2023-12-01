@@ -1,4 +1,4 @@
-# **Q1 : Virtualization:**
+# Q1 : Virtualization:
         In Virtualization, the first I have done is download and install the Oracle Virtual Box and then I have download the Ubuntu VM from osboxes.org 
       (https://www.osboxes.org/) ,
          Image: Ubuntu 23.10 Mantic Minotaur ,
