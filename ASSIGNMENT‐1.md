@@ -86,6 +86,29 @@ Atlast , the file **73772114189.txt** is pushed to the remote repo which is push
 
 
 
+
+# Q3: Jenkins:
+
+     Here,first I have Download and install Jenkins in the Ubuntu.It is confirmed by check the version of jenkins by giving the command as **jenkins -- version**.
+
+### **Here's the Screenshot of the jenkins version page:**
+
+![jenkins version](https://github.com/8610467370/73772114189/assets/109857892/248c3b05-df4f-4d9d-b606-639834f3c8a8)
+
+Then, Configure Jenkins with the user name of my register number as 73772114189.
+
+### **Here's the Screenshot of the jenkins configure page:**
+
+Then, Create a freestyle project with the name of 73772114189_CI_JOB to display my register number (73772114189) using echo command. 
+
+### **Here's the Screenshot of the jenkins freestyle project page:**
+
+
+
+
+
+
+
    
 
 
