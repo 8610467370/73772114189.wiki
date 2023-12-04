@@ -118,13 +118,18 @@ Then, Create a freestyle project with the name of **73772114189_CI_JOB** to disp
   
 ### **Here's the Screenshot of the react app page and the development server page:**
 
-The next is to Edit the app to display the below mentioned details: 
+The next is to edit the app to display the below mentioned details: 
 	* Name:
 * 	Department:
 * 	Year:
 * 	Register Number:
 * 	Area of Interest:
 
+### **Here's the Screenshot of the react app  development server page with the editable content:**
+
+Then , the next task is to test the app locally by using the commands **npm install , npm run build , npm install -g serve ,npm install -g pm2 ,**and finally **pm2 serve build 8082 --spa** and then take the screenshot .
+
+### **Here's the Screenshot of the locally tested react app:**
 
 
 
