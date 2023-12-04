@@ -151,12 +151,15 @@ Then , the next task is to test the app locally by using the commands **npm inst
 
 The final step is to delpoy the same app in github pages.It is done using the command **npm run deploy**, before using this we have set the **homepage** ,**predeploy** and **deploy** variables in package.json file.
 
-This is the deployement link:  https://8610467370.github.io/7377214189 
+This is the deployement link:  https://8610467370.github.io/73772114189 
 
 ### **Here's the Screenshots of the deployment into github pages:**
 ![rundeploy](https://github.com/8610467370/73772114189/assets/109857892/556f29ec-64a1-4320-bbd6-b7098addc1d8)
 
 ![Screenshot from 2023-12-04 04-24-41](https://github.com/8610467370/73772114189/assets/109857892/a3814728-7f93-49b9-8fcf-172d0497354e)
+
+![Screenshot from 2023-12-04 04-27-26](https://github.com/8610467370/73772114189/assets/109857892/6418e09d-ab6f-4928-8be5-0240800d014c)
+
 
 ![Screenshot from 2023-12-04 04-27-18](https://github.com/8610467370/73772114189/assets/109857892/197a3124-dd02-45ac-a504-5d229b8b3b5a)
 
