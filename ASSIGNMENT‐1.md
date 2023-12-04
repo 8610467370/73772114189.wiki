@@ -118,6 +118,10 @@ Then, Create a freestyle project with the name of **73772114189_CI_JOB** to disp
   
 ### **Here's the Screenshot of the react app page and the development server page:**
 
+![reactSuccess](https://github.com/8610467370/73772114189/assets/109857892/a2150612-14a6-4a82-b17a-555bd4b976ea)
+![Screenshot from 2023-12-02 07-16-02](https://github.com/8610467370/73772114189/assets/109857892/461feb3c-f5bf-41ae-8d86-8994ceb141b2)
+
+
 The next is to edit the app to display the below mentioned details: 
 	* Name:
 * 	Department:
@@ -127,9 +131,15 @@ The next is to edit the app to display the below mentioned details:
 
 ### **Here's the Screenshot of the react app  development server page with the editable content:**
 
+![Screenshot from 2023-12-03 20-11-13](https://github.com/8610467370/73772114189/assets/109857892/25bd86b5-de9a-4895-812a-12a6eb55830d)
+
+
 Then , the next task is to test the app locally by using the commands **npm install , npm run build , npm install -g serve ,npm install -g pm2 ,**and finally **pm2 serve build 8082 --spa** and then take the screenshot .
 
 ### **Here's the Screenshot of the locally tested react app:**
+
+![pm2](https://github.com/8610467370/73772114189/assets/109857892/64d12825-7432-4cf4-a481-fff1f2b6309f)
+![Screenshot from 2023-12-04 03-16-23](https://github.com/8610467370/73772114189/assets/109857892/7f0672b8-1b20-4e87-a35c-3f8502639f2d)
 
 
 
