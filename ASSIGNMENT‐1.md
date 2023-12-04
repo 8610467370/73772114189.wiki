@@ -112,6 +112,18 @@ Then, Create a freestyle project with the name of **73772114189_CI_JOB** to disp
 ![jenkinsechoOUT](https://github.com/8610467370/73772114189/assets/109857892/bc68d88a-8a7c-48b1-a938-d86911a4d99a)
 
 
+# Q4: Create react app 
+
+  The First step is to create a basic react app by using the command **npx create-react-app myapp** , then change the directory to myapp by giving the command as **cd myapp** ,then start the development server by using the command as **npm start**.
+  
+### **Here's the Screenshot of the react app page and the development server page:**
+
+The next is to Edit the app to display the below mentioned details: 
+	* Name:
+* 	Department:
+* 	Year:
+* 	Register Number:
+* 	Area of Interest:
 
 
 
