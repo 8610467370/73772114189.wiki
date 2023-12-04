@@ -97,12 +97,19 @@ Atlast , the file **73772114189.txt** is pushed to the remote repo which is push
 
 Then, Configure Jenkins with the user name of my register number as 73772114189.
 
-### **Here's the Screenshot of the jenkins configure page:**
+### **Here's the Screenshot of the jenkins configure page and the jenkins ready page:**
+
+![jenkinsAccount](https://github.com/8610467370/73772114189/assets/109857892/e31113bc-daca-4fe4-b40b-40df96bc6720)
+
+![jenkinsReady](https://github.com/8610467370/73772114189/assets/109857892/2e4aaf84-2a6b-4251-8394-050542b4cc33)
+
+
 
 Then, Create a freestyle project with the name of 73772114189_CI_JOB to display my register number (73772114189) using echo command. 
 
-### **Here's the Screenshot of the jenkins freestyle project page:**
+### **Here's the Screenshot of the jenkins freestyle project page that displays the register number as 73772114189:**
 
+![jenkinsechoOUT](https://github.com/8610467370/73772114189/assets/109857892/bc68d88a-8a7c-48b1-a938-d86911a4d99a)
 
 
 
