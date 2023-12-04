@@ -138,7 +138,7 @@ The next is to edit the app to display the below mentioned details:
 ![Screenshot from 2023-12-03 20-11-13](https://github.com/8610467370/73772114189/assets/109857892/25bd86b5-de9a-4895-812a-12a6eb55830d)
 
 
-Then , the next task is to test the app locally by using the commands npm install , **npm run build** , **npm install -g serve** ,**npm install -g pm2** ,and finally **pm2 serve build 8082 --spa** and then take the screenshot .
+Then , the next task is to test the app locally by using the commands **npm install** , **npm run build** , **npm install -g serve** ,**npm install -g pm2** ,and finally **pm2 serve build 8082 --spa** and then take the screenshot .
 
 ### **Here's the Screenshot of the locally tested react app:**
 
@@ -148,6 +148,10 @@ Then , the next task is to test the app locally by using the commands npm instal
 ![pm28086](https://github.com/8610467370/73772114189/assets/109857892/40b031c0-a4b8-47c3-9032-be9bc1cde2d4)
 
 ![succ8086](https://github.com/8610467370/73772114189/assets/109857892/6ccf1cb8-dad4-457a-bb28-17eac12a7afd)
+
+The final step is to delpoy the same app in github pages.
+
+### **Here's the Screenshot of the locally tested react app:**
 
 
 
