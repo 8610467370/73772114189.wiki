@@ -105,7 +105,7 @@ Then, Configure Jenkins with the user name of my register number as **7377211418
 
 
 
-Then, Create a freestyle project with the name of **73772114189_CI_JOB **to display my register number (**73772114189**) using echo command. 
+Then, Create a freestyle project with the name of **73772114189_CI_JOB** to display my register number (**73772114189**) using echo command. 
 
 ### **Here's the Screenshot of the jenkins freestyle project page that displays the register number as **73772114189**:**
 
