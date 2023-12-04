@@ -118,8 +118,12 @@ Then, Create a freestyle project with the name of **73772114189_CI_JOB** to disp
   
 ### **Here's the Screenshot of the react app page and the development server page:**
 
-![reactSuccess](https://github.com/8610467370/73772114189/assets/109857892/a2150612-14a6-4a82-b17a-555bd4b976ea)
-![Screenshot from 2023-12-02 07-16-02](https://github.com/8610467370/73772114189/assets/109857892/461feb3c-f5bf-41ae-8d86-8994ceb141b2)
+![npx](https://github.com/8610467370/73772114189/assets/109857892/7341be7f-acbf-4883-b4da-ecc77595fcd4)
+
+![npmscucc](https://github.com/8610467370/73772114189/assets/109857892/c599ce88-67a1-4e98-b61e-38320c5f53c8)
+
+![reactdev](https://github.com/8610467370/73772114189/assets/109857892/acb6663b-5868-4b1c-8b2e-0a4a82aec0dd)
+
 
 
 The next is to edit the app to display the below mentioned details: 
@@ -138,8 +142,13 @@ Then , the next task is to test the app locally by using the commands npm instal
 
 ### **Here's the Screenshot of the locally tested react app:**
 
-![pm2](https://github.com/8610467370/73772114189/assets/109857892/64d12825-7432-4cf4-a481-fff1f2b6309f)
-![Screenshot from 2023-12-04 03-16-23](https://github.com/8610467370/73772114189/assets/109857892/7f0672b8-1b20-4e87-a35c-3f8502639f2d)
+
+![npm build](https://github.com/8610467370/73772114189/assets/109857892/2c4dab9e-3dbd-4d09-bd70-c94cda05e9fc)
+
+![pm28086](https://github.com/8610467370/73772114189/assets/109857892/40b031c0-a4b8-47c3-9032-be9bc1cde2d4)
+
+![succ8086](https://github.com/8610467370/73772114189/assets/109857892/6ccf1cb8-dad4-457a-bb28-17eac12a7afd)
+
 
 
 
