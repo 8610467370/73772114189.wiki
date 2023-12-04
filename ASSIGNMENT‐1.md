@@ -89,7 +89,7 @@ Atlast , the file **73772114189.txt** is pushed to the remote repo which is push
 
 # Q3: Jenkins:
 
-     Here,first I have Download and install Jenkins in the Ubuntu.It is confirmed by check the version of jenkins by giving the command as **jenkins -- version**.
+Here,first I have Download and install Jenkins in the Ubuntu.It is confirmed by check the version of jenkins by giving the command as **jenkins -- version**.
 
 ### **Here's the Screenshot of the jenkins version page:**
 
