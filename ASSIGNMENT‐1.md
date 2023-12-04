@@ -95,7 +95,7 @@ Here,first I have Download and install Jenkins in the Ubuntu.It is confirmed by 
 
 ![jenkins version](https://github.com/8610467370/73772114189/assets/109857892/248c3b05-df4f-4d9d-b606-639834f3c8a8)
 
-Then, Configure Jenkins with the user name of my register number as 73772114189.
+Then, Configure Jenkins with the user name of my register number as **73772114189**.
 
 ### **Here's the Screenshot of the jenkins configure page and the jenkins ready page:**
 
@@ -105,9 +105,9 @@ Then, Configure Jenkins with the user name of my register number as 73772114189.
 
 
 
-Then, Create a freestyle project with the name of 73772114189_CI_JOB to display my register number (73772114189) using echo command. 
+Then, Create a freestyle project with the name of **73772114189_CI_JOB **to display my register number (**73772114189**) using echo command. 
 
-### **Here's the Screenshot of the jenkins freestyle project page that displays the register number as 73772114189:**
+### **Here's the Screenshot of the jenkins freestyle project page that displays the register number as **73772114189**:**
 
 ![jenkinsechoOUT](https://github.com/8610467370/73772114189/assets/109857892/bc68d88a-8a7c-48b1-a938-d86911a4d99a)
 
