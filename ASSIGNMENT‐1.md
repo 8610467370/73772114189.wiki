@@ -165,7 +165,12 @@ This is the deployement link:  https://8610467370.github.io/73772114189
 
 
 
+# Q5: Deploy the app in Github Pages via Jenkins:
 
+
+Here, the first task I have done is to create a new freestyle job in Jenkins with the name of 73772114189_REACT_JOB and then automate the deployment of above created code in this job and the job should be successfully executed. Finally added the screenshot for each step in GitHub Wiki with the topics and commands .
+
+ 
 
    
 
