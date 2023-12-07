@@ -29,24 +29,24 @@ And then write a playbook to perform the below mentioned things:
 
 Here, the first step I have done is to download and install Docker in the Ubuntu VM.
 
-### Here's the screenshot of docker version displayed:
+### Here's the screenshot of docker hello world displayed:
 
-![Screenshot from 2023-12-07 09-41-20](https://github.com/8610467370/73772114189/assets/109857892/fe87f4c3-a772-4b4f-84a0-d5bb46a132c3)
+![Screenshot from 2023-12-06 00-05-17](https://github.com/8610467370/73772114189/assets/109857892/ef4c5a01-ecd0-45db-a5c6-e95e41e9c1da)
+
 
 And then I have create an account in DockerHub with my personal email ID 
 
-### Here's the screenshot of docker version displayed:
+### Here's the screenshot of dockerhub acount displayed:
 
 ![Screenshot from 2023-12-07 09-43-22](https://github.com/8610467370/73772114189/assets/109857892/31b86711-1462-4683-878f-afaf630fa106)
 
 
 Then, I have done the following things in the Docker:
+
 * Pull the image called alpine
 
-### Here's the screenshot of docker version displayed:
+### Here's the screenshot of alpine image pulled and tag the image displayed:
  
-![Screenshot from 2023-12-07 09-46-36](https://github.com/8610467370/73772114189/assets/109857892/8cac616a-fbfc-4b5b-8b69-df7459ba7b4d)
-
 * Tag the alpine image with your register_number
 * Push the new image to the dockerhub
 
