@@ -51,7 +51,7 @@ Then, I have done the following things in the Docker:
 
 ### Here's the screenshot of alpine image pulled and tag the image displayed:
  
-* Tag the alpine image with your register_number
+* Tag the alpine image with your 73772114189
 * Push the new image to the dockerhub
 
 ![Screenshot from 2023-12-07 09-41-20](https://github.com/8610467370/73772114189/assets/109857892/afae3515-dba4-4c32-96cb-cd611c44933d)
