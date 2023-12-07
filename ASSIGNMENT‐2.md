@@ -1,6 +1,6 @@
 # Q1: Configuration Management | Ansible 
 
-Here, the first step is to download and install Ansible in the Ubuntu VM 
+Here, the first step is to download and install **Ansible** in the Ubuntu VM 
 
 ### Here's the screenshot of ansible version displayed:
 
@@ -8,9 +8,9 @@ Here, the first step is to download and install Ansible in the Ubuntu VM
 
 
 And then write a playbook to perform the below mentioned things: 
-* Create a directory named 73772114189
-* 	Create a file named 73772114189.txt 
-* 	Install the package called tree
+* Create a directory named **73772114189**
+* 	Create a file named **73772114189.txt**
+* 	Install the package called **tree**
 
 ### Here's the screenshot of directory,file created and tree package installed.
 ![dir_file](https://github.com/8610467370/73772114189/assets/109857892/939017de-8b86-432c-80c4-2b99da49c099)
