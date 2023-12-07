@@ -33,6 +33,10 @@ Here, the first step I have done is to download and install Docker in the Ubuntu
 
 ![Screenshot from 2023-12-06 00-05-17](https://github.com/8610467370/73772114189/assets/109857892/ef4c5a01-ecd0-45db-a5c6-e95e41e9c1da)
 
+### Here's the screenshot of docker version displayed:
+
+![Screenshot from 2023-12-07 09-41-36](https://github.com/8610467370/73772114189/assets/109857892/548adf22-7a37-47f6-8c75-500b56940c16)
+
 
 And then I have create an account in DockerHub with my personal email ID 
 
