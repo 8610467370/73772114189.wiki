@@ -8,8 +8,8 @@ Here, the first step is to download and install Ansible in the Ubuntu VM
 
 
 And then write a playbook to perform the below mentioned things: 
-* Create a file named Registration_Number.txt 
-* 	Create a file named Registration_Number
+* Create a directory named 73772114189
+* 	Create a file named 73772114189.txt 
 * 	Install the package called tree
 
 ### Here's the screenshot of directory,file created and tree package installed.
@@ -21,6 +21,8 @@ And then write a playbook to perform the below mentioned things:
 ### Here's the screenshot of playbook commited to GitHub repo:
 
 ![play_github](https://github.com/8610467370/73772114189/assets/109857892/653171a5-a868-4bf8-9f5d-4eece72db917)
+
+![Screenshot from 2023-12-05 23-54-29](https://github.com/8610467370/73772114189/assets/109857892/4a02c277-5dac-44f8-a10e-17836418fae2)
 
 
 And finally document all the steps with screenshots in GitHub Wiki. 
