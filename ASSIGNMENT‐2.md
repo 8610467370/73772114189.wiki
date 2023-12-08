@@ -68,7 +68,7 @@ Here, the first thing I have done is to download and install Prometheus in the U
 ![Screenshot from 2023-12-08 08-21-13](https://github.com/8610467370/73772114189/assets/109857892/4c8e88aa-dedd-4dcb-984a-fc126ceaf1a2)
 
 
-And then I confirm that Prometheus is up and running by accessing its web interface by type localhost:9090 int the browser.Next check the "Targets" page to ensure that Prometheus is successfully scraping metrics by giving localhost:9090/targets.
+And then I confirm that Prometheus is up and running by accessing its web interface by type **localhost:9090** int the browser.Next check the "Targets" page to ensure that Prometheus is successfully scraping metrics by giving **localhost:9090/targets.**
 
 ### Here's the screenshot of prometheus running page and prometheus target page:
 
