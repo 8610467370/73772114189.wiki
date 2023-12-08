@@ -127,7 +127,7 @@ Then, Create a freestyle project with the name of **73772114189_CI_JOB** to disp
 
 
 The next is to edit the app to display the below mentioned details: 
-	* Name:
+	*  Name:
 * 	Department:
 * 	Year:
 * 	Register Number:
