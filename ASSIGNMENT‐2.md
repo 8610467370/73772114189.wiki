@@ -25,7 +25,7 @@ And then write a playbook to perform the below mentioned things:
 ![Screenshot from 2023-12-05 23-54-29](https://github.com/8610467370/73772114189/assets/109857892/4a02c277-5dac-44f8-a10e-17836418fae2)
 
 
-#Containerization and Orchestration| Docker 
+# Containerization and Orchestration| Docker 
 
 Here, the first step I have done is to download and install Docker in the Ubuntu VM.
 
