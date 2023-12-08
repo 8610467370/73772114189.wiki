@@ -59,4 +59,10 @@ Then, I have done the following things in the Docker:
 
 * Finally,all the steps with screenshots are documented in GitHub Wiki.
 
+Q3: Prometheus 5M
+1.	Download and install Prometheus in the Ubuntu VM 1M
+2.	Configure Prometheus to scrape basic metrics from the machine itself. 1M
+3.	Confirm that Prometheus is up and running by accessing its web interface 1M
+4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 1M
+5.	Document all the steps in GitHub Wiki 1M
 
