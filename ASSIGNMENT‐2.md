@@ -78,3 +78,20 @@ And then I confirm that Prometheus is up and running by accessing its web interf
 
 Finally ,documented all the steps in GitHub Wiki.
 
+
+# Q8: Dev.to Post: 
+Here,the first I have create an account in Dev.to website. 
+
+### Here's the screenshot of account created in Dev.to website:
+
+![Screenshot (92)](https://github.com/8610467370/73772114189/assets/109857892/92f25a5e-6a2d-415a-965d-020b9a11e8cf)
+
+
+Then,create a public post in the same website for the maventool with the given template: 
+	* Programming Language used to create that tool
+* 	Parent Company of that tool
+* 	Tool Overview: Purpose and Functionality
+* 	Logo of that tool
+* 	Whether it is open source or paid one
+
+Here's the link of the dev.to post : https://dev.to/sam6103/maven-unleashed-streamlining-java-development-7fe
