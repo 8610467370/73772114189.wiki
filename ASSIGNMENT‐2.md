@@ -40,7 +40,7 @@ Here, the first step I have done is to download and install Docker in the Ubuntu
 
 And then I have create an account in DockerHub with my personal email ID 
 
-### Here's the screenshot of dockerhub acount displayed:
+### Here's the screenshot of dockerhub account displayed:
 
 ![Screenshot from 2023-12-07 09-43-22](https://github.com/8610467370/73772114189/assets/109857892/31b86711-1462-4683-878f-afaf630fa106)
 
@@ -55,14 +55,15 @@ Then, I have done the following things in the Docker:
 * Push the new image to the dockerhub
 
 ![Screenshot from 2023-12-07 09-41-20](https://github.com/8610467370/73772114189/assets/109857892/afae3515-dba4-4c32-96cb-cd611c44933d)
+![Screenshot from 2023-12-07 09-34-36](https://github.com/8610467370/73772114189/assets/109857892/51011d59-0627-47c1-81d3-9875572c0724)
 
 
 * Finally,all the steps with screenshots are documented in GitHub Wiki.
 
-Q3: Prometheus 5M
-1.	Download and install Prometheus in the Ubuntu VM 1M
-2.	Configure Prometheus to scrape basic metrics from the machine itself. 1M
-3.	Confirm that Prometheus is up and running by accessing its web interface 1M
-4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 1M
-5.	Document all the steps in GitHub Wiki 1M
+Q3: Prometheus 
+Download and install Prometheus in the Ubuntu VM 
+Configure Prometheus to scrape basic metrics from the machine itself.
+Confirm that Prometheus is up and running by accessing its web interface.
+Check the "Targets" page to ensure that Prometheus is successfully scraping metrics.
+Document all the steps in GitHub Wiki.
 
