@@ -40,7 +40,7 @@ Here, the first step I have done is to download and install Docker in the Ubuntu
 
 And then I have create an account in DockerHub with my personal email ID 
 
-### Here's the screenshot of dockerhub account displayed:
+### Here's the screenshot of dockerhub account created:
 
 ![Screenshot from 2023-12-07 09-43-22](https://github.com/8610467370/73772114189/assets/109857892/31b86711-1462-4683-878f-afaf630fa106)
 
