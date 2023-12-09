@@ -90,8 +90,6 @@ Here,the first step I have done is to download and install Grafana in the Ubuntu
 
 ![Screenshot from 2023-12-08 22-14-59](https://github.com/8610467370/73772114189/assets/109857892/fbed6275-d32e-4c01-8dc6-1e569e5b3f00)
 
-
-
 And then configure Prometheus as a data source in Grafana. 
 
 ### Here's the screenshot of configure Prometheus as a data source in Grafana:
@@ -111,6 +109,37 @@ Then, I have create a simple Grafana dashboard that visualizes metrics collected
 
 Finally, document all the steps in GitHub Wiki.
 
+# Q5: Poster Designing and Presentation:
+
+In this, I have create a poster by taking the topic as **Maven **in the given syllabus of DevOps. 
+
+### Here's the image of that poster:
+
+![Screenshot (95)](https://github.com/8610467370/73772114189/assets/109857892/510bf9ac-2918-4847-86a3-85bcf2ffb7ef)
+
+
+
+# Q6: Case Studies of Successful DevOps Implementations: 
+
+Create a PPT by taking a real-world case studies of Amazon that have successfully implemented DevOps practices.
+PPT will be having the below mentioned details:
+* Slide 1: Title Slide
+* Slide 2: Introduction
+* Slide 3: Background
+* Slide 4: Objectives of DevOps Implementation
+* Slide 5: DevOps Practices Implemented
+* Slide 6: Implementation Details
+* Slide 7: Tools and Technologies Used
+* Slide 8: Results and Achievements
+* Slide 9: Challenges Faced 
+* Slide 10: Solutions and Strategies
+* Slide 11: Cultural Impact
+* Slide 12: Lessons Learned
+* Slide 13: Future Roadmap
+* Slide 14: Testimonials
+* Slide 15: Visual Metrics
+
+**Here's the link of the PPT : **
 
 # Q8: Dev.to Post: 
 Here,the first I have create an account in Dev.to website. 
@@ -127,4 +156,4 @@ Then,create a public post in the same website for the maventool with the given t
 * 	Logo of that tool
 * 	Whether it is open source or paid one
 
-Here's the link of the dev.to post : https://dev.to/sam6103/maven-unleashed-streamlining-java-development-7fe
+**Here's the link of the dev.to post : https://dev.to/sam6103/maven-unleashed-streamlining-java-development-7fe**
