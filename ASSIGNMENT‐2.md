@@ -121,7 +121,7 @@ In this, I have create a poster by taking the topic as **Maven **in the given sy
 
 # Q6: Case Studies of Successful DevOps Implementations: 
 
-Create a PPT by taking a real-world case studies of Amazon that have successfully implemented DevOps practices.
+Here, I have create a PPT by taking a real-world case study of Amazon company that have successfully implemented DevOps practices.
 PPT will be having the below mentioned details:
 * Slide 1: Title Slide
 * Slide 2: Introduction
@@ -139,7 +139,7 @@ PPT will be having the below mentioned details:
 * Slide 14: Testimonials
 * Slide 15: Visual Metrics
 
-**Here's the link of the PPT : **
+Here's the link of the PPT :
 
 # Q8: Dev.to Post: 
 Here,the first I have create an account in Dev.to website. 
