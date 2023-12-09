@@ -139,7 +139,7 @@ PPT will be having the below mentioned details:
 * Slide 14: Testimonials
 * Slide 15: Visual Metrics
 
-Here's the link of the PPT :
+**Here's the link of the PPT :https://drive.google.com/drive/folders/12p2a00aE1kku_qk65Tzm3BUHwSqsW_8U**
 
 # Q8: Dev.to Post: 
 Here,the first I have create an account in Dev.to website. 
