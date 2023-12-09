@@ -1,6 +1,6 @@
 # Q1: Configuration Management | Ansible 
 
-Here, the first step is to download and install **Ansible** in the Ubuntu VM 
+Here, the first step I have done is to download and install **Ansible** in the Ubuntu VM 
 
 ### Here's the screenshot of ansible version displayed:
 
@@ -77,6 +77,39 @@ And then I confirm that Prometheus is up and running by accessing its web interf
 
 
 Finally ,documented all the steps in GitHub Wiki.
+
+# Q4: Grafana: 
+
+Here,the first step I have done is to download and install Grafana in the Ubuntu VM.
+
+### Here's the screenshot of grafana status page and grafana we interface page:
+
+![Screenshot from 2023-12-08 22-05-00](https://github.com/8610467370/73772114189/assets/109857892/2bed74f7-545c-4fa5-a7fb-ae3ceb368b77)
+
+![Screenshot from 2023-12-08 22-05-46](https://github.com/8610467370/73772114189/assets/109857892/9185f80f-b6c3-405c-89d4-641755821e52)
+
+![Screenshot from 2023-12-08 22-14-59](https://github.com/8610467370/73772114189/assets/109857892/fbed6275-d32e-4c01-8dc6-1e569e5b3f00)
+
+
+
+And then configure Prometheus as a data source in Grafana. 
+
+### Here's the screenshot of configure Prometheus as a data source in Grafana:
+
+![Screenshot from 2023-12-08 22-24-26](https://github.com/8610467370/73772114189/assets/109857892/be9629f9-d909-408e-bd10-c543f435f8a6)
+
+![Screenshot from 2023-12-08 22-24-37](https://github.com/8610467370/73772114189/assets/109857892/eb577f6a-f279-4e4a-b0f0-a620eadf6693)
+
+Then, I have create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
+
+### Here's the screenshot of configure Prometheus as a data source in Grafana:
+
+![Screenshot from 2023-12-08 22-30-45](https://github.com/8610467370/73772114189/assets/109857892/45c68efe-ea2d-41e7-8f20-777e0464b8e4)
+
+![Screenshot from 2023-12-08 22-31-18](https://github.com/8610467370/73772114189/assets/109857892/a2caef66-6321-403e-8713-fec072131d97)
+
+
+Finally, document all the steps in GitHub Wiki.
 
 
 # Q8: Dev.to Post: 
