@@ -171,6 +171,13 @@ This is the deployement link:  https://8610467370.github.io/73772114189
 Here, the first task I have done is to create a new freestyle job in Jenkins with the name of **73772114189_REACT_JOB** and then automate the deployment of above created code in this job and the job should be successfully executed. Finally added the screenshot for each step in GitHub Wiki with the topics and commands .
 
  
+# Q6: Video Creation Assignment: DevOps in 3 Minutes: 
+
+I have create a concise and engaging 3-minute video that provides a comprehensive overview of the tool **Maven **in the given syllabus of DevOps.
+
+### **Here's the URL of the Video I have made on the topic **Maven**:**
+
+https://lnkd.in/gFCHzXi7
 
    
 
