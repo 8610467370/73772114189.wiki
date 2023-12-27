@@ -115,8 +115,7 @@ In this, I have create a poster by taking the topic as **Maven **in the given sy
 
 ### Here's the image of that poster:
 
-![Screenshot (95)](https://github.com/8610467370/73772114189/assets/109857892/510bf9ac-2918-4847-86a3-85bcf2ffb7ef)
-
+![Black and Orange Halloween Pumpkin Modern Infographic](https://github.com/8610467370/73772114189/assets/109857892/3ccb2170-e59d-48c6-b6a0-121876b116c4)
 
 
 # Q6: Case Studies of Successful DevOps Implementations: 
