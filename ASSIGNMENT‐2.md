@@ -141,6 +141,24 @@ PPT will be having the below mentioned details:
 
 **Here's the link of the PPT :https://drive.google.com/drive/folders/12p2a00aE1kku_qk65Tzm3BUHwSqsW_8U**
 
+
+# Q7: LinkedIn Post: 
+I have created a linkedin post , it includes
+- My Poster
+- My Github URL
+- My documentation URL
+- My video that I have recorded
+- My experience in this course
+- And below people are be tagged
+	- KSRCT Linkedin handle
+	- Principal Sir's and Vice Principal Sir's Linkedin handle
+	- Director Mam's handle
+	- HOD Mam's handle (Including CSE and IT)
+	- Trainer's handle
+
+
+**Here's the link of the Linkedin post : https://www.linkedin.com/in/samuvel-raja-9251512a6/recent-activity/all/
+
 # Q8: Dev.to Post: 
 Here,the first I have create an account in Dev.to website. 
 
