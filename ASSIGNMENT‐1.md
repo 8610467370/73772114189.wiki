@@ -170,6 +170,11 @@ This is the deployement link:  https://8610467370.github.io/73772114189
 
 Here, the first task I have done is to create a new freestyle job in Jenkins with the name of **73772114189_REACT_JOB** and then automate the deployment of above created code in this job and the job should be successfully executed. Finally added the screenshot for each step in GitHub Wiki with the topics and commands .
 
+### **Here's the Screenshots of the above Process:**
+
+![ubuntu  Running  - Oracle VM VirtualBox 27-12-2023 14_35_47](https://github.com/8610467370/73772114189/assets/109857892/52c098b8-b84e-407f-9d71-f7c5431fd9dd)
+![ubuntu  Running  - Oracle VM VirtualBox 27-12-2023 14_21_48](https://github.com/8610467370/73772114189/assets/109857892/e556c5a5-c289-4ef5-8729-14c34f8805e2)
+
  
 # Q6: Video Creation Assignment: DevOps in 3 Minutes: 
 
